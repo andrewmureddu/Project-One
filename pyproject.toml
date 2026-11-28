@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cantor-autonomy"
+version = "2.0.0"
+description = "Zero-dependency ultrametric tree inference, uncertainty-gated exploration, Kesten-Stigum delegation, OWF-3 alignment, and Byzantine Kalman-Parity Wavelet sieving."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+cantor-autonomy = "cantor_autonomy.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["cantor_autonomy*"]

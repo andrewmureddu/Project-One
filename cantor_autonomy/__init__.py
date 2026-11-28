@@ -1,0 +1,86 @@
+"""cantor_autonomy: Zero-dependency ultrametric inference, alignment, and Byzantine wavelet sieving."""
+
+__version__ = "2.0.0"
+
+from .alignment import (
+    AlignmentAudit,
+    AlignmentEvent,
+    DelegationGate,
+    EasementTransition,
+    OWF3Codec,
+    P2PHandshakeGate,
+    RoomAlignmentProtocol,
+    RoomPerception,
+    RoomRegimeTag,
+    SubagentDelegationPlan,
+    SubagentHandshake,
+)
+from .cascades import CantorQNDCascade, MixedQuantumCascade, PrimorialMixedCascade
+from .control import ACTSConfig, ACTSController, CantorBanditEnv, run_bandit_trajectory
+from .epistemic import AuditRecord, PredictionSpec, PreRegistrationLedger, Verdict
+from .sieve import (
+    CorrelatedParitySieve,
+    HarmonicCascadeRG,
+    HeterogeneousParityPrecision,
+    KPWTAnalysis,
+    KalmanParityWaveletTransform,
+    MSTARConfig,
+    MSTARController,
+    MSTARStepResult,
+    PeelingFault,
+    PeelingResult,
+    ShermanMorrisonDeconvolution,
+    branch_geometry,
+)
+from .spaces import (
+    DyadicCantorSpace,
+    FIRST_PRIMES,
+    PrimorialSieveSpace,
+    longest_common_prefix,
+    power_law_variances,
+    tree_correlated_variances,
+)
+
+__all__ = [
+    "__version__",
+    "DyadicCantorSpace",
+    "PrimorialSieveSpace",
+    "FIRST_PRIMES",
+    "longest_common_prefix",
+    "power_law_variances",
+    "tree_correlated_variances",
+    "ACTSConfig",
+    "CantorBanditEnv",
+    "ACTSController",
+    "run_bandit_trajectory",
+    "CantorQNDCascade",
+    "MixedQuantumCascade",
+    "PrimorialMixedCascade",
+    "PreRegistrationLedger",
+    "PredictionSpec",
+    "AuditRecord",
+    "Verdict",
+    "OWF3Codec",
+    "RoomRegimeTag",
+    "RoomPerception",
+    "EasementTransition",
+    "AlignmentAudit",
+    "AlignmentEvent",
+    "RoomAlignmentProtocol",
+    "SubagentDelegationPlan",
+    "DelegationGate",
+    "SubagentHandshake",
+    "P2PHandshakeGate",
+    "branch_geometry",
+    "HarmonicCascadeRG",
+    "HeterogeneousParityPrecision",
+    "CorrelatedParitySieve",
+    "ShermanMorrisonDeconvolution",
+    "KPWTAnalysis",
+    "PeelingFault",
+    "PeelingResult",
+    "KalmanParityWaveletTransform",
+    "MSTARConfig",
+    "MSTARStepResult",
+    "MSTARController",
+]
